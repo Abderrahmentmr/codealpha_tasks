@@ -1,0 +1,102 @@
+[
+  {
+    "question": "How do I reset my student portal password?",
+    "alternate_questions": ["I forgot my portal password", "How can I change my login password?", "I forgot my password for the student website", "I cannot remember my login password"],
+    "answer": "Open the student portal login page and select 'Forgot Password'. Enter your registered email address and follow the reset link sent to your inbox."
+  },
+  {
+    "question": "How do I register for courses?",
+    "alternate_questions": ["Where can I enroll in a class?", "How can I add a subject for this semester?"],
+    "answer": "Sign in to the student portal, open Course Registration, choose your semester, and add available courses to your schedule. Confirm the selection before the registration deadline."
+  },
+  {
+    "question": "When does course registration close?",
+    "alternate_questions": ["What is the deadline to register for classes?", "When is the last day to enroll in courses?"],
+    "answer": "Registration deadlines are shown in the academic calendar and the student portal. Please complete registration before the listed deadline to avoid late-registration restrictions."
+  },
+  {
+    "question": "How can I pay my tuition fees?",
+    "alternate_questions": ["Where do I pay university fees?", "What payment methods are accepted for tuition?"],
+    "answer": "You can pay tuition through the Fees section of the student portal using the available online payment options. Contact the Finance Office if you need an instalment plan or a payment receipt."
+  },
+  {
+    "question": "How do I download my fee receipt?",
+    "alternate_questions": ["Where can I find my tuition payment receipt?", "I need proof that I paid my fees"],
+    "answer": "After a successful payment, open the Fees or Payment History section in the student portal. Select the transaction and choose Download Receipt."
+  },
+  {
+    "question": "How do I apply for a scholarship?",
+    "alternate_questions": ["Where can I submit a scholarship application?", "I need financial aid information"],
+    "answer": "Visit the Scholarships section of the student portal to review eligibility, required documents, and application dates. Submit the application before the published deadline."
+  },
+  {
+    "question": "How do I check my exam timetable?",
+    "alternate_questions": ["When are my exams?", "Where can I see the exam schedule?"],
+    "answer": "Your exam timetable is available in the Academic Calendar or Examination section of the student portal. Check it again before each exam because room assignments can change."
+  },
+  {
+    "question": "How can I view my grades?",
+    "alternate_questions": ["Where are my results?", "How do I check my marks?"],
+    "answer": "Open the Results or Grades section of the student portal, select the relevant semester, and view your published grades. Contact your department if a result is missing after the official release date."
+  },
+  {
+    "question": "How do I request an official transcript?",
+    "alternate_questions": ["I need my academic transcript", "Where can I get my marksheet?"],
+    "answer": "Submit a transcript request through the Academic Records section of the portal. Processing time and any applicable fee will be displayed before you submit the request."
+  },
+  {
+    "question": "How do I get a student ID card?",
+    "alternate_questions": ["I lost my university ID card", "Where can I collect my student card?"],
+    "answer": "New students can collect an ID card from Student Services after completing registration. If your card is lost or damaged, submit a replacement request through Student Services."
+  },
+  {
+    "question": "How do I update my phone number or address?",
+    "alternate_questions": ["I moved and need to change my address", "How can I edit my contact details?"],
+    "answer": "Go to Profile or Personal Details in the student portal, update your information, and save the changes. Some changes may require verification by Student Services."
+  },
+  {
+    "question": "How can I contact my course instructor?",
+    "alternate_questions": ["What is my professor's email address?", "I need to message my lecturer"],
+    "answer": "Instructor contact details and office hours are usually listed on the course page in the learning platform. Use your university email and include your course code in the subject line."
+  },
+  {
+    "question": "How do I access the online learning platform?",
+    "alternate_questions": ["I cannot find my course materials", "Where are my online classes?"],
+    "answer": "Sign in to the online learning platform with your student account. Your registered courses should appear on the dashboard within 24 hours of successful course registration."
+  },
+  {
+    "question": "What should I do if a course is full?",
+    "alternate_questions": ["There are no seats left in my class", "How can I join a full course?"],
+    "answer": "Check whether a waitlist is available in Course Registration. You can also contact your academic adviser to discuss alternatives or whether an extra seat may become available."
+  },
+  {
+    "question": "How do I drop or withdraw from a course?",
+    "alternate_questions": ["I want to remove a class from my schedule", "Can I cancel a registered course?"],
+    "answer": "Open Course Registration and select the course you want to drop. Review the withdrawal deadline and any academic or fee consequences before confirming the request."
+  },
+  {
+    "question": "How do I book an appointment with my academic adviser?",
+    "alternate_questions": ["I need to meet my adviser", "How can I schedule academic counselling?"],
+    "answer": "Use the Advising section of the student portal or contact your department office to view available appointment times. Prepare your questions and current course plan before the meeting."
+  },
+  {
+    "question": "How do I report a technical problem with the portal?",
+    "alternate_questions": ["The student website is not working", "I cannot log in to the portal"],
+    "answer": "First try refreshing the page or using another browser. If the problem continues, contact IT Support with a screenshot, the time of the issue, and the error message if one appears."
+  },
+  {
+    "question": "Where can I find the academic calendar?",
+    "alternate_questions": ["When do classes start?", "I need the semester dates"],
+    "answer": "The academic calendar is published on the university website and in the student portal. It includes semester dates, holidays, registration periods, and examination weeks."
+  },
+  {
+    "question": "How can I get a bonafide or enrollment certificate?",
+    "alternate_questions": ["I need proof that I am a student", "Where do I download my enrollment letter?"],
+    "answer": "Request an enrollment certificate from the Academic Records or Documents section of the student portal. The certificate is usually available to download once the request is approved."
+  },
+  {
+    "question": "What are the library opening hours?",
+    "alternate_questions": ["When is the library open?", "What time does the library close?"],
+    "answer": "Library opening hours are listed on the library website and may change during holidays or examination periods. Check the current schedule before visiting."
+  }
+]
