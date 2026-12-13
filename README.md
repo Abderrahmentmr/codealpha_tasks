@@ -46,8 +46,6 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-On this computer, the Python launcher is not configured even though Python 3.12 is installed. Use this command instead for the first line above:
-
 ```powershell
 & "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe" -m venv .venv
 ```
@@ -80,32 +78,7 @@ python -m unittest test_chatbot.py
 - `Where can I find my course materials?`
 - `I need proof that I am a student`
 
-## Customising the FAQ data
 
-Edit `faqs.json` to change the chatbot topic or make the answers match a real organisation. Each FAQ must include a `question` and `answer`; `alternate_questions` is optional but makes matching more accurate.
 
-```json
-{
-  "question": "How do I reset my student portal password?",
-  "alternate_questions": ["I forgot my portal password"],
-  "answer": "Open the login page and select 'Forgot Password'."
-}
-```
 
-## Task-requirement checklist
 
-| Requirement | Included |
-|---|---|
-| FAQ questions and answers | Yes - `faqs.json` |
-| NLP text preprocessing | Yes - NLTK tokenization, stop-word removal, and stemming |
-| Similarity matching | Yes - TF-IDF and cosine similarity |
-| Best matching answer | Yes |
-| Simple chat interface | Yes - Streamlit |
-
-## GitHub publishing
-
-Create a GitHub repository named **`CodeAlpha_FAQChatbot`**, then upload the files in this folder. Do not upload `.venv/`; it is already excluded by `.gitignore`.
-
-## Important note
-
-The provided FAQ answers are realistic demonstration content, not official university policy. Replace them with verified information before using this app for a real institution.
